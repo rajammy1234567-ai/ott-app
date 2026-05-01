@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Avengers: Endgame",
+    "image": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+    "rating": "8.4",
+    "description": "After the devastating events of Infinity War, the Avengers assemble once more.",
+    "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": 2,
+    "title": "Joker",
+    "image": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/n6bUvigpRFqSwmPp1m2YADdbRBc.jpg",
+    "rating": "8.5",
+    "description": "A mentally troubled comedian embarks on a downward spiral.",
+    "video": "https://www.w3schools.com/html/movie.mp4"
+  },
+  {
+    "id": 3,
+    "title": "Stranger Things",
+    "image": "https://image.tmdb.org/t/p/w500/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
+    "rating": "8.7",
+    "description": "Kids uncover supernatural mysteries in their town.",
+    "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": 4,
+    "title": "Money Heist",
+    "image": "https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/8G9G1wJ5TbYk7l2eZl9k9nX0W3H.jpg",
+    "rating": "8.3",
+    "description": "A mastermind leads a heist on the Royal Mint of Spain.",
+    "video": "https://www.w3schools.com/html/movie.mp4"
+  },
+  {
+    "id": 5,
+    "title": "John Wick",
+    "image": "https://image.tmdb.org/t/p/w500/fZPSd91yGE9fCcCe6OoQr6E0VBe.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/umC04Cozevu8nn3JTDJ1pc7PVTn.jpg",
+    "rating": "8.2",
+    "description": "An ex-hitman comes out of retirement for revenge.",
+    "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+  }
+]

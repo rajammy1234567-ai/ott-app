@@ -1,0 +1,170 @@
+/* GLOBAL */
+body {
+  background: #0b0b0b;
+  color: white;
+  overflow-x: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.9), transparent) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 60px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #0b0b0b 10%, transparent 60%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.hero-content p {
+  opacity: 0.8;
+}
+
+.hero-content button {
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+/* ROW */
+.movie-row {
+  padding: 20px 40px;
+}
+
+.movie-row h5 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* SCROLL */
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  scroll-behavior: smooth;
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.movie-card {
+  flex: 0 0 auto;
+  width: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* HOVER PREMIUM EFFECT */
+.movie-card:hover {
+  transform: scale(1.2);
+  z-index: 20;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+  opacity: 0;
+  transition: 0.4s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 12px;
+}
+
+.movie-card:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h6 {
+  font-size: 14px;
+  margin: 0;
+}
+
+.overlay p {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* PLAY BUTTON */
+.play-btn {
+  position: absolute;
+  top: 40%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  padding: 10px 14px;
+  font-size: 20px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.movie-card:hover .play-btn {
+  opacity: 1;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  padding: 30px;
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    height: 60vh;
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .movie-card {
+    width: 140px;
+  }
+
+  .movie-card img {
+    height: 200px;
+  }
+}
